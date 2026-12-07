@@ -1,0 +1,1 @@
+var e=`/elva-3d/assets/elva-logo-circle-transparent-bAFyzzC6.png`;export{e as t};

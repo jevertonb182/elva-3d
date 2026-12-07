@@ -1,0 +1,1 @@
+var e=`/elva-3d/assets/elva-avatar-isolated-DX2bSjdH.webp`;export{e as t};

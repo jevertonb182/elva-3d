@@ -1,0 +1,1 @@
+var e=`/elva-3d/assets/aurea-brand-card-DzvTfDnG.jpg`,t=`/elva-3d/assets/aurea-editorial-CzPjyI4N.jpg`;export{e as n,t};
